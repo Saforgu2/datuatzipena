@@ -1,0 +1,100 @@
+------------------------------------------------------------------------------------------------------------------------
+
+[2026-03-22 20:50:49 #1 store] 
+Database '/home/sami/git/datuatzipena/users.temp' is opened by 249647@archlinux
+
+------------------------------------------------------------------------------------------------------------------------
+
+[2026-03-22 20:54:12 #1 store] 
+Database '/home/sami/git/datuatzipena/users.temp' has been recovered (tr. 12-12)
+
+[2026-03-22 20:54:12 #2 store] 
+Database '/home/sami/git/datuatzipena/users.temp' is opened by 250063@archlinux
+
+------------------------------------------------------------------------------------------------------------------------
+
+[2026-03-22 21:00:26 #1 store] 
+Database '/home/sami/git/datuatzipena/users.temp' is opened by 250701@archlinux
+
+------------------------------------------------------------------------------------------------------------------------
+
+[2026-03-22 21:02:56 #1 store] 
+Database '/home/sami/git/datuatzipena/users.temp' is opened by 251152@archlinux
+
+------------------------------------------------------------------------------------------------------------------------
+
+[2026-03-22 21:04:27 #1 store] 
+Database '/home/sami/git/datuatzipena/users.temp' is opened by 251643@archlinux
+
+------------------------------------------------------------------------------------------------------------------------
+
+[2026-03-22 21:06:46 #1 store] 
+Database '/home/sami/git/datuatzipena/users.temp' is opened by 252001@archlinux
+
+------------------------------------------------------------------------------------------------------------------------
+
+[2026-03-22 21:08:06 #1 store] 
+Database '/home/sami/git/datuatzipena/users.temp' is opened by 252340@archlinux
+
+------------------------------------------------------------------------------------------------------------------------
+
+[2026-03-22 21:08:24 #1 store] 
+Database '/home/sami/git/datuatzipena/users.temp' is opened by 253029@archlinux
+
+------------------------------------------------------------------------------------------------------------------------
+
+[2026-03-22 21:08:51 #1 store] 
+Database '/home/sami/git/datuatzipena/users.temp' is opened by 253280@archlinux
+
+------------------------------------------------------------------------------------------------------------------------
+
+[2026-03-22 21:09:12 #1 store] 
+Database '/home/sami/git/datuatzipena/users.temp' is opened by 253751@archlinux
+
+------------------------------------------------------------------------------------------------------------------------
+
+[2026-03-22 21:11:00 #1 store] 
+Database '/home/sami/git/datuatzipena/users.temp' is opened by 254157@archlinux
+
+[2026-03-22 21:11:00 #2 type] 
+Type domain.Flight is not enhanced.
+
+[2026-03-22 21:11:00 #3 type] 
+Type domain.ConcreteFlight is not enhanced.
+
+------------------------------------------------------------------------------------------------------------------------
+
+[2026-03-22 21:11:13 #1 store] 
+Database '/home/sami/git/datuatzipena/users.temp' has been recovered (tr. 13-13)
+
+[2026-03-22 21:11:13 #2 store] 
+Database '/home/sami/git/datuatzipena/users.temp' is opened by 254398@archlinux
+
+[2026-03-22 21:11:13 #3 type] 
+Type domain.Flight is not enhanced.
+
+[2026-03-22 21:11:13 #4 type] 
+Type domain.ConcreteFlight is not enhanced.
+
+------------------------------------------------------------------------------------------------------------------------
+
+[2026-03-22 21:24:40 #1 store] 
+Database '/home/sami/git/datuatzipena/users.temp' is opened by 257295@archlinux
+
+[2026-03-22 21:24:40 #2 type] 
+Type domain.Flight is not enhanced.
+
+[2026-03-22 21:24:40 #3 type] 
+Type domain.ConcreteFlight is not enhanced.
+
+------------------------------------------------------------------------------------------------------------------------
+
+[2026-03-22 21:29:39 #1 store] 
+Database '/home/sami/git/datuatzipena/users.temp' is opened by 258549@archlinux
+
+[2026-03-22 21:29:39 #2 type] 
+Type domain.Flight is not enhanced.
+
+[2026-03-22 21:29:39 #3 type] 
+Type domain.ConcreteFlight is not enhanced.
+
